@@ -1,0 +1,6 @@
+{
+  "name": "Aura Grand | Hotel Reception & Room Optimizer",
+  "description": "Streamlined hotel reception management system with automated multi-constraint room assignment, express check-in, keycard encoding, and live floor matrix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
